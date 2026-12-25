@@ -1,6 +1,7 @@
 # Athar AI
 
 ## Summary
+
 Athar AI is an educational AI project idea that helps teachers identify learning gaps and recommend personalized learning activities.
 
 Building AI course project.
