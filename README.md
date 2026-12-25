@@ -1,25 +1,24 @@
-# Athar-AI-Idea# Athar AI
+# Athar AI
 
 ## Summary
+Athar AI is an educational AI project idea that helps teachers identify learning gaps and recommend personalized learning activities.
 
-Athar AI is a proposed educational artificial intelligence system that helps teachers identify learning gaps, analyze student performance, and recommend personalized learning activities while protecting student privacy.
+Building AI course project.
 
 ## Background
-
-The idea aims to improve educational outcomes through early intervention and personalized learning.
+Improving student learning through artificial intelligence.
 
 ## How is it used?
+Teachers analyze assessment results to identify learning needs.
 
-Teachers would use AI-generated recommendations to support students based on their learning needs.
+## Data sources and AI methods
+Synthetic assessment data and machine learning.
 
 ## Challenges
-
-Student privacy, data security, and fairness.
+Student privacy, fairness and data security.
 
 ## What next?
-
-Develop and evaluate a prototype using synthetic data.
+Develop and evaluate a prototype.
 
 ## Acknowledgments
-
-Original educational concept by Muna Khamis Ali, UAE.
+Muna Khamis Ali, UAE.
